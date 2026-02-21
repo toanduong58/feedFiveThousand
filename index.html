@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishTime!!</title>
+    <style>
+        @font-face {
+            font-family:'metal';
+            src: url('MetalMania-Regular.ttf') format('truetype');
+        }
+        @font-face {
+            font-family: 'eepyCreepy';
+            src: url('creepyFont.ttf') format('truetype');
+        }
+        .body{
+            background-image:linear-gradient(#000000,#cf2102);
+            background-repeat: no-repeat,repeat;
+        }
+        .heading{
+            font-family:metal;
+            text-align:center;
+            margin-top:20%;
+            margin-bottom:10%;
+            color:red;
+        }
+        .scripture{
+            font-family:eepyCreepy;
+            text-align:center;
+            margin-left:17%;
+            margin-right:17%;
+            font-size: x-large;
+            border-style:solid;
+            border-color: red;
+            padding: 10px;
+        }
+        .benediction{
+            text-align:center;
+            margin:5%;
+            font-family:eepyCreepy;
+            font-size: large;
+        }
+        .buttonAlign{
+            text-align:center;
+        }
+        .button{
+            background-color:#1a1919;
+            color: #cf2102;
+            font-family:metal;
+            margin-bottom: 50%;
+            font-size:large;
+        }
+        
+    </style>
+</head>
+<body class="body">
+    <h1 class="heading">Verse of the Day</h1>
+    <div>
+        <p class="scripture" id="verse">random verse goes here!</p>
+    </div>
+    <p class="benediction">May these words live in your heart and teach you wisdom.</p>
+    <div class="buttonAlign">
+        <button class="button" onclick="document.location='C:/Users/aliza/Desktop/Fund_Prog/phisherofmen/Catch-and-Release%20Protocol.html'">UNSUBSCRIBE</button>
+    </div>
+</body>
+<script>
+    const verses =['1 Peter 5:8 "Be sober-minded; be watchful. Your adversary the devil prowls around like a roaring lion, seeking someone to devour."',
+        '2 Kings 6:29 “So we cooked my son and ate him. And on the next day I said to her, ‘Give your son, that we may eat him,’ But she has hidden her son.”',
+        'Revelation 20:15 “Terror and the pit and the snare are upon you, O inhabitant of the earth!...for the windows of heaven are opened, and the foundations of the earth tremble.”',
+        'Luke 12:5 “But I will warn you whom to fear: fear him who, after he has killed, has authority to cast into hell. Yes, I tell you, fear him!”',
+        'Hebrews 10:27 “No sacrifice for sins is left, but only a fearful expectation of judgment and of raging fire that will consume the enemies of God.”',
+        'Deuteronomy 28:20 “The LORD will send on you curses, confusion and rebuke in everything you put your hand to, until you are destroyed and come to sudden ruin because of the evil you have done in forsaking him.”',
+        'Deuteronomy 28:45 “All of these curses will come on you. They will pursue you and overtake you until you are destroyed, because you did not obey the LORD your God and observe the commands and decrees he gave you.”',
+        'Philippians 3:19 “Their end is destruction, their god is their belly, and they glory in their shame, with minds set on earthly things.”',
+        'Romans 3:13 “Their throats are open graves; their tongues practice deceit. The poison of vipers is on their lips”',
+        'Jeremiah 48:3 “A voice! A cry from Horonaim, ‘Desolation and great destruction!’”']
+    document.getElementById("verse").innerHTML = verses[Math.floor(Math.random()*verses.length)];
+</script>
+</html>
